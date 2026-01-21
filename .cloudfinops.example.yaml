@@ -1,0 +1,19 @@
+# CloudFinOps Configuration
+# Copy this file to ~/.cloudfinops.yaml and update with your settings
+
+# GCP Project ID (required)
+project: "your-project-id"
+
+# Billing Account ID (required for budget commands)
+billing_account: "XXXXXX-XXXXXX-XXXXXX"
+
+# BigQuery billing export dataset and table
+# These should match your GCP billing export configuration
+billing_dataset: "billing_export"
+billing_table: "gcp_billing_export_v1"
+
+# Default output format (table, json, csv)
+output: "table"
+
+# Default number of days to analyze
+default_days: 30
